@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "531307ad-2c5f-4eec-85dd-b6f0e76e21b3",
+  "path": "esp32-debugging",
+  "path_key": "esp32-debugging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

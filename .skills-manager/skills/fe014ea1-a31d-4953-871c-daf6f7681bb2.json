@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fe014ea1-a31d-4953-871c-daf6f7681bb2",
+  "path": "lark-task",
+  "path_key": "lark-task",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

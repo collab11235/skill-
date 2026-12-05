@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8a69cf0-5d5d-471a-8535-7740b3c4d6e5",
+  "path": "caveman-compress",
+  "path_key": "caveman-compress",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

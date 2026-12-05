@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4424d5b1-f3c7-43ee-9304-4922472b6760",
+  "path": "embedded-systems",
+  "path_key": "embedded-systems",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74fc2c73-01fa-439d-962e-77043609b652",
+  "path": "resume-analysis",
+  "path_key": "resume-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

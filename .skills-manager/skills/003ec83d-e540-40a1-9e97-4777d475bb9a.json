@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "003ec83d-e540-40a1-9e97-4777d475bb9a",
+  "path": "llm-evaluation",
+  "path_key": "llm-evaluation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

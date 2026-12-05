@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "199e4066-f020-439b-a265-9fd1ded8e805",
+  "path": "github-repo-analyzer",
+  "path_key": "github-repo-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

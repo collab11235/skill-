@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b909dbce-66fb-46bd-8c74-2bfab064e667",
+  "path": "caveman-commit",
+  "path_key": "caveman-commit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

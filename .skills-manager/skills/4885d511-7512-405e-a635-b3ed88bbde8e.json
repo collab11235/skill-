@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4885d511-7512-405e-a635-b3ed88bbde8e",
+  "path": "unfreeze",
+  "path_key": "unfreeze",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

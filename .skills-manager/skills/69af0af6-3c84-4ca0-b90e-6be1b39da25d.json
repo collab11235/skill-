@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69af0af6-3c84-4ca0-b90e-6be1b39da25d",
+  "path": "plan-eng-review",
+  "path_key": "plan-eng-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

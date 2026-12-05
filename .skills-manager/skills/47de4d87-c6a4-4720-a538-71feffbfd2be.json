@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47de4d87-c6a4-4720-a538-71feffbfd2be",
+  "path": "esp32-firmware-engineer",
+  "path_key": "esp32-firmware-engineer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5470e9a-d769-4514-a749-ebeccae1f5e2",
+  "path": "gstack-ship",
+  "path_key": "gstack-ship",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

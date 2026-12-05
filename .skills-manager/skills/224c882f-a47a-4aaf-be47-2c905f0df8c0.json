@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "224c882f-a47a-4aaf-be47-2c905f0df8c0",
+  "path": "taibu-divination",
+  "path_key": "taibu-divination",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

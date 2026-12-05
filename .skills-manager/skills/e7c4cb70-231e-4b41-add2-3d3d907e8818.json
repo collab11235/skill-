@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e7c4cb70-231e-4b41-add2-3d3d907e8818",
+  "path": "careful",
+  "path_key": "careful",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

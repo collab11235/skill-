@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64e3c196-3571-4f5a-903b-be40b84dc352",
+  "path": "interview-simulator",
+  "path_key": "interview-simulator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

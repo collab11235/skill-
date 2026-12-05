@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6e408aa-6f8a-4a44-89c6-7b0751a447f5",
+  "path": "lobehub-skills-search-engine",
+  "path_key": "lobehub-skills-search-engine",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

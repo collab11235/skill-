@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "371d4746-7ad5-4710-9f16-66a5603c39d4",
+  "path": "archify",
+  "path_key": "archify",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

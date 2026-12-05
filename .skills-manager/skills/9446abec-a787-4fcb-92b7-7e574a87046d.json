@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9446abec-a787-4fcb-92b7-7e574a87046d",
+  "path": "personal-retrospective",
+  "path_key": "personal-retrospective",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

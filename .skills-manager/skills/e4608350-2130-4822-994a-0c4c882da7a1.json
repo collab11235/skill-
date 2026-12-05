@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e4608350-2130-4822-994a-0c4c882da7a1",
+  "path": "project-collaboration-2",
+  "path_key": "project-collaboration-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

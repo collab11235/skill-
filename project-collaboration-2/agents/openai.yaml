@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Collaboration"
+  short_description: "通过逐步讨论、关键确认和实际验证，协作完成真实的软件项目开发"
+  default_prompt: "Use $project-collaboration to build this project with me step by step, discussing architecture and core files before implementation."

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3614bfb0-e001-46f7-8117-2b65756bc9c0",
+  "path": "autoplan",
+  "path_key": "autoplan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6cd1047f-7092-4a7c-86db-ab38d98aee60",
+  "path": "plan-ceo-review",
+  "path_key": "plan-ceo-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0962e6d-e80c-4d57-9b4b-c980a4cadadd",
+  "path": "fastapi-python",
+  "path_key": "fastapi-python",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

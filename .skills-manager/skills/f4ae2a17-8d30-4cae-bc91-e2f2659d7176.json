@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4ae2a17-8d30-4cae-bc91-e2f2659d7176",
+  "path": "lark-workflow-standup-report",
+  "path_key": "lark-workflow-standup-report",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

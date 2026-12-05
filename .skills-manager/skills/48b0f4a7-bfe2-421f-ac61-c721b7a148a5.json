@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "48b0f4a7-bfe2-421f-ac61-c721b7a148a5",
+  "path": "lark-calendar",
+  "path_key": "lark-calendar",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人复盘｜任务与游戏"
+  short_description: "客观追问任务与游戏中的问题，形成具体改进和验证方法，并按要求归档到 Notion"
+  default_prompt: "使用 $personal-retrospective 带我做一次个人复盘，一次追问一个关键问题，最后整理到 Notion。"

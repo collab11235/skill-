@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11dbf7f4-928d-46c4-8111-f9a9bc31031b",
+  "path": "crawl4ai-skill",
+  "path_key": "crawl4ai-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

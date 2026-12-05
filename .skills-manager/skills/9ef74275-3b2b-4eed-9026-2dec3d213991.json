@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ef74275-3b2b-4eed-9026-2dec3d213991",
+  "path": "freeze",
+  "path_key": "freeze",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

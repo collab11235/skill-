@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dfb95874-98a0-4a54-9fc3-5752a870cf5b",
+  "path": "python-design-patterns",
+  "path_key": "python-design-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

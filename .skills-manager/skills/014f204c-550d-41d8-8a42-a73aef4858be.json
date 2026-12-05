@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "014f204c-550d-41d8-8a42-a73aef4858be",
+  "path": "caveman-review",
+  "path_key": "caveman-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

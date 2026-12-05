@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b405f4dd-5568-4018-94ca-d5b26a5b434a",
+  "path": "gstack-upgrade",
+  "path_key": "gstack-upgrade",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

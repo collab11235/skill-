@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dbc98825-300d-4b2d-91d5-56ce98d86519",
+  "path": "diagram-design",
+  "path_key": "diagram-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

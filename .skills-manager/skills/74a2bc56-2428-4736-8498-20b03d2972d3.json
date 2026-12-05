@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74a2bc56-2428-4736-8498-20b03d2972d3",
+  "path": "lark-contact",
+  "path_key": "lark-contact",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

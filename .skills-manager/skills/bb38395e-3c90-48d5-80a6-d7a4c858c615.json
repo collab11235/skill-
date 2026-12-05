@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bb38395e-3c90-48d5-80a6-d7a4c858c615",
+  "path": "cavecrew",
+  "path_key": "cavecrew",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
